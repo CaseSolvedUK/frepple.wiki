@@ -64,3 +64,5 @@ python -m pip install .
 [For more build info](https://docs.python.org/3.7/extending/building.html)
 
 [For more frepple API info](https://frepple.org/docs/current/integration-guide/low-level-integration/python.php)
+
+[Frepple Domain Model](https://frepple.org/docs/current/model-reference/domain-model.php)
