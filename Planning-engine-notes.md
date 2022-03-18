@@ -5,3 +5,59 @@ Apparently frepple is a built python module that can be used independently:
 https://frepple.org/docs/current/integration-guide/low-level-integration/python.php
 
 Is the released community version crippled?
+
+
+## How to use the frepple python module:
+1. Compile frepple according to this:
+[Install Guide](https://frepple.org/docs/current/installation-guide/linux-compiling.php)
+
+2. Copy and setup the shared object:
+```
+cp ../bin/libfrepple.so /usr/lib/
+nano ~/.bashrc
+  alias python='python3'
+  export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib
+  ldconfig
+```
+
+3. Log out and back in
+
+4. Put the missing pythonextension.cpp file in frepple/src:
+
+```
+#include "frepple.h"
+#include "freppleinterface.h"
+using namespace frepple;
+
+/** Used to initialize frePPLe as a Python extension module. */
+PyMODINIT_FUNC PyInit_frepple(void)
+{
+  try
+  {
+    // Initialize frePPLe, without reading the configuration
+    // files init.xml or init.py
+    FreppleInitialize(false);
+    return PythonInterpreter::getModule();
+  }
+  catch(const exception& e)
+  {
+    PyErr_SetString(PyExc_SystemError, e.what());
+    return nullptr;
+  }
+  catch (...)
+  {
+    PyErr_SetString(PyExc_SystemError, "Initialization failed");
+    return nullptr;
+  }
+}
+```
+
+5. Install the frepple library extension. Take the version from frepple/build/setup.py
+```
+cd frepple/src
+export LIB_DIR=/usr/lib
+export VERSION=6.21.0
+export TMPDIR=.
+python -m pip install setuptools wheel
+python setup.py build
+```
