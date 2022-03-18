@@ -57,7 +57,6 @@ PyMODINIT_FUNC PyInit_frepple(void)
 cd frepple/src
 export LIB_DIR=/usr/lib
 export VERSION=6.21.0
-export TMPDIR=.
 python -m pip install setuptools wheel
 python setup.py build
 ```
