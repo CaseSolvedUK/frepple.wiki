@@ -59,6 +59,6 @@ export LIB_DIR=/usr/lib
 export VERSION=6.21.0
 python -m pip install setuptools wheel
 python setup.py build
-python setup.py install
+python -m pip install .
 ```
 [For more info](https://docs.python.org/3.7/extending/building.html)
