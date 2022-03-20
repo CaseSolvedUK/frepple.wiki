@@ -6,19 +6,19 @@ From [integration](https://github.com/msf4-0/ERPNext-Frepple-Integration/blob/ma
 NOTE: integration only supports "Transfer Material Against == Work Order"
 
 ### Inputs
-Delivery Operation Plan = Job Card
-Buffer = Bin (stock of item at location)
-Demand = Sales Order Items
-Item = Item
-Customer = Customer
-Location = Warehouse & Company
-Resource = Employee & Workstation (Employee would need to filtered for particular categories)
-Skill = Skill
-Resource Skill = Employee Skill Map
-Supplier = Supplier
-Operation = BOM Operation (need a 'routing' per BOM and 'time_per' per BOM Operation)
-Operation Material = BOM (end) & BOM Item (start, negative quantity)
-Operation Resource = BOM Operation Workstation
+* Delivery Operation Plan = Job Card
+* Buffer = Bin (stock of item at location)
+* Demand = Sales Order Items
+* Item = Item
+* Customer = Customer
+* Location = Warehouse & Company
+* Resource = Employee & Workstation (Employee would need to filtered for particular categories)
+* Skill = Skill
+* Resource Skill = Employee Skill Map
+* Supplier = Supplier
+* Operation = BOM Operation (need a 'routing' per BOM and 'time_per' per BOM Operation)
+* Operation Material = BOM (end) & BOM Item (start, negative quantity)
+* Operation Resource = BOM Operation Workstation
 
 ## solverplan.cpp
 
