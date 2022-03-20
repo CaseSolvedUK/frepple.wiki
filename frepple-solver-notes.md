@@ -1,8 +1,10 @@
 Demand comparison:
+
 priority then due_date then quantity then alphabetical name
 
 ## Object Mapping
 From [integration](https://github.com/msf4-0/ERPNext-Frepple-Integration/blob/master/frepple/frepple/doctype/frepple_integration_data_fetching/frepple_integration_data_fetching.py)
+
 NOTE: integration only supports "Transfer Material Against == Work Order"
 
 ### Inputs
