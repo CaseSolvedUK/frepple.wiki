@@ -1,6 +1,8 @@
 Demand comparison:
-
-priority then due_date then quantity then alphabetical name
+1. priority
+2. due_date
+3. quantity
+4. alphabetical name
 
 ## Object Mapping
 From [integration](https://github.com/msf4-0/ERPNext-Frepple-Integration/blob/master/frepple/frepple/doctype/frepple_integration_data_fetching/frepple_integration_data_fetching.py)
