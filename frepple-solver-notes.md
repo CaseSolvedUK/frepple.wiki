@@ -26,6 +26,10 @@ NOTE: integration only supports "Transfer Material Against == Work Order"
 
 ## solverplan.cpp
 
-1. Job is created for each batch in delivery. Delivery is demand quantity - already planned quantity
+1. Delivery Operation is created for each batch in delivery. Delivery is demand quantity - already planned quantity
+2. Solve buffers per level?
+3. Sort demands according to priority, for each demand solve
+4. Remove all previous purchases and recreate
+5. Solve buffer safety stock
+6. Create Operation Batches
 
-2. 
